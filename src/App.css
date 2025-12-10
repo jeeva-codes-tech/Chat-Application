@@ -1,0 +1,47 @@
+#root
+{
+    width: 100%;
+}
+.App
+{
+    text-align: center;
+}
+.chat-message
+{
+    background-color: #a9a7a7;
+    padding: 1em;
+    max-height: 450px;
+    overflow-y: auto;
+    border-radius: 25px;
+    color: gray;
+    align-items: flex-end;
+   
+}
+.message-right
+{
+    background: #91fbff;
+    border-radius: 25px;
+    padding: 0.5em 1em !important;
+    margin: 1em ;
+   
+    
+}
+.message-left
+{
+    background: aliceblue;
+    border-radius: 25px;
+    padding: 0.5em 1em !important;
+    margin: 1em;
+    
+}
+.message-text
+{
+    font-size: 17px;
+    padding: 10px;
+}
+.logo-icon
+{
+    height: 50px;
+    width: 50px;
+    border-radius: 200px;
+}
